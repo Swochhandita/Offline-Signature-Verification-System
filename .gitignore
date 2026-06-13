@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Trained model
+Models/
+
+# Database
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node modules
+frontend/node_modules/
+
+# React build
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
